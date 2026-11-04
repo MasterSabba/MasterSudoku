@@ -244,12 +244,12 @@
         let selectedIdx = 0, noteMode = false, seconds = 0, timerInterval;
         let currentDifficulty = 'easy';
         
-        let score = parseInt(localStorage.getItem('mp_score')) || parseInt(localStorage.getItem('ms_score')) || 0;
+        // Valuta separata per le skin del Sudoku (non intacca i punti totali dell'Hub)
+        let sudokuGems = parseInt(localStorage.getItem('ms_sudoku_gems')) || 0;
         let unlockedSkins = JSON.parse(localStorage.getItem('ms_skins')) || ['default'];
         let activeSkin = localStorage.getItem('ms_active_skin') || 'default';
 
-        localStorage.setItem('mp_score', score);
-        document.getElementById('pts').innerText = score;
+        document.getElementById('pts').innerText = sudokuGems;
         let hasWon = false;
 
         function applySkin(skin) {
@@ -301,15 +301,15 @@
         }
 
         function buySkin(skin, cost) {
-            if (score >= cost) {
-                score -= cost;
-                localStorage.setItem('mp_score', score);
-                document.getElementById('pts').innerText = score;
+            if (sudokuGems >= cost) {
+                sudokuGems -= cost;
+                localStorage.setItem('ms_sudoku_gems', sudokuGems);
+                document.getElementById('pts').innerText = sudokuGems;
                 if (!unlockedSkins.includes(skin)) unlockedSkins.push(skin);
                 localStorage.setItem('ms_skins', JSON.stringify(unlockedSkins));
                 applySkin(skin);
             } else {
-                alert("Punti insufficienti!");
+                alert("Gemme del Sudoku insufficienti! Gioca altre partite per accumularle.");
             }
         }
 
@@ -495,14 +495,15 @@
 
                 if (!hasWon) {
                     hasWon = true;
-                    score += bonus;
-                    localStorage.setItem('mp_score', score);
-                    document.getElementById('pts').innerText = score;
+                    // Aggiunge le gemme alla valuta interna del Sudoku e invia anche i punti all'Hub
+                    sudokuGems += bonus;
+                    localStorage.setItem('ms_sudoku_gems', sudokuGems);
+                    document.getElementById('pts').innerText = sudokuGems;
                     triggerGameWin('sudoku', bonus);
                 }
 
                 document.getElementById('win-time').innerText = "Tempo: " + document.getElementById('timer').innerText;
-                document.getElementById('win-bonus').innerText = `+${bonus} 💎 salvati!`;
+                document.getElementById('win-bonus').innerText = `+${bonus} 💎 aggiunti!`;
                 document.getElementById('win-modal').classList.remove('hidden');
             }
         }
