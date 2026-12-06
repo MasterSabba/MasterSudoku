@@ -7,93 +7,102 @@
     <style>
         /* Tema Base: Indigo Dark */
         :root {
-            --bg: #0f172a;
-            --bg-grad: radial-gradient(circle at top, #1e293b 0%, #0f172a 70%);
-            --card-bg: #1e293b;
+            --bg: #0b1120;
+            --bg-grad: radial-gradient(circle at 50% -10%, #1e293b 0%, #0b1120 65%, #060913 100%);
+            --card-bg: rgba(30, 41, 59, 0.85);
+            --card-solid: #1e293b;
             --accent: #f59e0b;
             --accent-glow: rgba(245, 158, 11, 0.35);
             --accent-text: #0f172a;
             --danger: #f43f5e;
             --success: #10b981;
-            --text: #f1f5f9;
+            --text: #f8fafc;
             --text-muted: #94a3b8;
             --grid-line: #475569;
-            --cell-fixed: #e2e8f0;
-            --highlight-area: rgba(255, 255, 255, 0.04);
-            --highlight-same: rgba(245, 158, 11, 0.25);
-            --highlight-sel: rgba(245, 158, 11, 0.18);
+            --grid-subline: rgba(148, 163, 184, 0.14);
+            --cell-fixed: #f1f5f9;
+            --highlight-same: rgba(245, 158, 11, 0.28);
+            --highlight-sel: rgba(245, 158, 11, 0.2);
         }
 
         /* 1. Emerald Classic */
         body.theme-emerald {
-            --bg: #062318;
-            --bg-grad: radial-gradient(circle at top, #0f3d2a 0%, #062318 72%);
-            --card-bg: #0d3324; --accent: #10b981; --accent-glow: rgba(16, 185, 129, 0.35);
+            --bg: #041b12;
+            --bg-grad: radial-gradient(circle at 50% -10%, #0f3d2a 0%, #041b12 72%);
+            --card-bg: rgba(13, 51, 36, 0.88); --card-solid: #0d3324;
+            --accent: #10b981; --accent-glow: rgba(16, 185, 129, 0.35);
             --accent-text: #042015; --text: #ecfdf5; --grid-line: #059669; --cell-fixed: #a7f3d0;
-            --highlight-same: rgba(16, 185, 129, 0.28); --highlight-sel: rgba(16, 185, 129, 0.18);
+            --highlight-same: rgba(16, 185, 129, 0.3); --highlight-sel: rgba(16, 185, 129, 0.2);
         }
 
         /* 2. Abyssal Ocean */
         body.theme-ocean {
-            --bg: #041527;
-            --bg-grad: radial-gradient(circle at top, #0b2d52 0%, #041527 72%);
-            --card-bg: #09233f; --accent: #38bdf8; --accent-glow: rgba(56, 189, 248, 0.35);
+            --bg: #03101f;
+            --bg-grad: radial-gradient(circle at 50% -10%, #0b2d52 0%, #03101f 72%);
+            --card-bg: rgba(9, 35, 63, 0.88); --card-solid: #09233f;
+            --accent: #38bdf8; --accent-glow: rgba(56, 189, 248, 0.35);
             --accent-text: #031324; --text: #f0f9ff; --grid-line: #0284c7; --cell-fixed: #bae6fd;
-            --highlight-same: rgba(56, 189, 248, 0.28); --highlight-sel: rgba(56, 189, 248, 0.18);
+            --highlight-same: rgba(56, 189, 248, 0.3); --highlight-sel: rgba(56, 189, 248, 0.2);
         }
 
         /* 3. Crimson Sunset */
         body.theme-crimson {
-            --bg: #18080a;
-            --bg-grad: radial-gradient(circle at top, #3b1117 0%, #18080a 72%);
-            --card-bg: #290e12; --accent: #fb923c; --accent-glow: rgba(251, 146, 60, 0.35);
+            --bg: #140608;
+            --bg-grad: radial-gradient(circle at 50% -10%, #3b1117 0%, #140608 72%);
+            --card-bg: rgba(41, 14, 18, 0.88); --card-solid: #290e12;
+            --accent: #fb923c; --accent-glow: rgba(251, 146, 60, 0.35);
             --accent-text: #1c080a; --text: #fff1f2; --grid-line: #e11d48; --cell-fixed: #fecdd3;
-            --highlight-same: rgba(251, 146, 60, 0.28); --highlight-sel: rgba(251, 146, 60, 0.18);
+            --highlight-same: rgba(251, 146, 60, 0.3); --highlight-sel: rgba(251, 146, 60, 0.2);
         }
 
         /* 4. Amethyst Royal */
         body.theme-amethyst {
-            --bg: #13091f;
-            --bg-grad: radial-gradient(circle at top, #2e154a 0%, #13091f 72%);
-            --card-bg: #201033; --accent: #c084fc; --accent-glow: rgba(192, 132, 252, 0.35);
+            --bg: #0f071a;
+            --bg-grad: radial-gradient(circle at 50% -10%, #2e154a 0%, #0f071a 72%);
+            --card-bg: rgba(32, 16, 51, 0.88); --card-solid: #201033;
+            --accent: #c084fc; --accent-glow: rgba(192, 132, 252, 0.35);
             --accent-text: #140822; --text: #faf5ff; --grid-line: #7e22ce; --cell-fixed: #e9d5ff;
-            --highlight-same: rgba(192, 132, 252, 0.28); --highlight-sel: rgba(192, 132, 252, 0.18);
+            --highlight-same: rgba(192, 132, 252, 0.3); --highlight-sel: rgba(192, 132, 252, 0.2);
         }
 
         /* 5. Sakura Blossom */
         body.theme-sakura {
-            --bg: #1f0d16;
-            --bg-grad: radial-gradient(circle at top, #471a31 0%, #1f0d16 72%);
-            --card-bg: #311523; --accent: #f472b6; --accent-glow: rgba(244, 114, 182, 0.35);
+            --bg: #1a0a12;
+            --bg-grad: radial-gradient(circle at 50% -10%, #471a31 0%, #1a0a12 72%);
+            --card-bg: rgba(49, 21, 35, 0.88); --card-solid: #311523;
+            --accent: #f472b6; --accent-glow: rgba(244, 114, 182, 0.35);
             --accent-text: #210915; --text: #fdf2f8; --grid-line: #db2777; --cell-fixed: #fbcfe8;
-            --highlight-same: rgba(244, 114, 182, 0.28); --highlight-sel: rgba(244, 114, 182, 0.18);
+            --highlight-same: rgba(244, 114, 182, 0.3); --highlight-sel: rgba(244, 114, 182, 0.2);
         }
 
         /* 6. Matrix Terminal */
         body.theme-matrix {
             --bg: #020802;
-            --bg-grad: radial-gradient(circle at top, #0a240a 0%, #020802 72%);
-            --card-bg: #061506; --accent: #4ade80; --accent-glow: rgba(74, 222, 128, 0.35);
+            --bg-grad: radial-gradient(circle at 50% -10%, #0a240a 0%, #020802 72%);
+            --card-bg: rgba(6, 21, 6, 0.9); --card-solid: #061506;
+            --accent: #4ade80; --accent-glow: rgba(74, 222, 128, 0.35);
             --accent-text: #031203; --text: #dcfce7; --grid-line: #16a34a; --cell-fixed: #86efac;
-            --highlight-same: rgba(74, 222, 128, 0.28); --highlight-sel: rgba(74, 222, 128, 0.18);
+            --highlight-same: rgba(74, 222, 128, 0.3); --highlight-sel: rgba(74, 222, 128, 0.2);
         }
 
         /* 7. Cyberpunk Neon */
         body.theme-cyberpunk {
-            --bg: #090514;
-            --bg-grad: radial-gradient(circle at top, #231147 0%, #090514 72%);
-            --card-bg: #140b26; --accent: #00f0ff; --accent-glow: rgba(0, 240, 255, 0.4);
+            --bg: #070410;
+            --bg-grad: radial-gradient(circle at 50% -10%, #231147 0%, #070410 72%);
+            --card-bg: rgba(20, 11, 38, 0.88); --card-solid: #140b26;
+            --accent: #00f0ff; --accent-glow: rgba(0, 240, 255, 0.4);
             --accent-text: #070412; --text: #fdf4ff; --grid-line: #e879f9; --cell-fixed: #f5d0fe;
-            --highlight-same: rgba(0, 240, 255, 0.25); --highlight-sel: rgba(232, 121, 249, 0.25);
+            --highlight-same: rgba(0, 240, 255, 0.28); --highlight-sel: rgba(232, 121, 249, 0.25);
         }
 
         /* 8. Obsidian Gold */
         body.theme-gold {
-            --bg: #090806;
-            --bg-grad: radial-gradient(circle at top, #261d09 0%, #090806 72%);
-            --card-bg: #16130c; --accent: #facc15; --accent-glow: rgba(250, 204, 21, 0.4);
+            --bg: #080705;
+            --bg-grad: radial-gradient(circle at 50% -10%, #261d09 0%, #080705 72%);
+            --card-bg: rgba(22, 19, 12, 0.9); --card-solid: #16130c;
+            --accent: #facc15; --accent-glow: rgba(250, 204, 21, 0.4);
             --accent-text: #120e02; --text: #fefce8; --grid-line: #a16207; --cell-fixed: #fef08a;
-            --highlight-same: rgba(250, 204, 21, 0.3); --highlight-sel: rgba(250, 204, 21, 0.2);
+            --highlight-same: rgba(250, 204, 21, 0.32); --highlight-sel: rgba(250, 204, 21, 0.22);
         }
 
         * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -103,82 +112,101 @@
             overflow: hidden; position: fixed; touch-action: manipulation;
             display: flex; flex-direction: column; align-items: center; justify-content: center;
             background: var(--bg-grad); background-color: var(--bg); color: var(--text);
-            font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; user-select: none;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            user-select: none;
             transition: background 0.35s ease, color 0.3s ease;
         }
 
         .exit-button {
-            position: fixed; top: 12px; left: 14px; font-size: 28px; line-height: 1;
-            color: rgba(255, 255, 255, 0.45); text-decoration: none; z-index: 900;
-            transition: all 0.2s ease; padding: 4px 8px;
+            position: fixed; top: 12px; left: 14px;
+            width: 38px; height: 38px; border-radius: 12px;
+            background: var(--card-bg); border: 1px solid rgba(255,255,255,0.12);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 24px; line-height: 1; color: var(--text-muted);
+            text-decoration: none; z-index: 900; backdrop-filter: blur(8px);
+            transition: all 0.2s ease;
         }
-        .exit-button:hover { color: #fff; transform: scale(1.1); }
+        .exit-button:hover { color: #fff; border-color: var(--accent); transform: scale(1.06); }
 
         .shop-trigger {
-            position: fixed; top: 12px; right: 12px; background: var(--card-bg);
-            border: 1.5px solid var(--accent); color: var(--text); padding: 7px 14px;
+            position: fixed; top: 12px; right: 14px; background: var(--card-bg);
+            border: 1.5px solid var(--accent); color: var(--text); padding: 8px 14px;
             border-radius: 12px; font-weight: 800; cursor: pointer; z-index: 900;
-            font-size: 0.85rem; box-shadow: 0 4px 14px var(--accent-glow);
-            display: flex; align-items: center; gap: 6px;
+            font-size: 0.82rem; box-shadow: 0 4px 16px var(--accent-glow);
+            display: flex; align-items: center; gap: 6px; backdrop-filter: blur(8px);
             transition: transform 0.2s, box-shadow 0.2s;
         }
-        .shop-trigger:hover { transform: translateY(-2px); }
+        .shop-trigger:hover { transform: translateY(-2px); box-shadow: 0 6px 20px var(--accent-glow); }
 
-        .header { margin-bottom: 4px; text-align: center; }
+        .header { margin-bottom: 6px; text-align: center; }
         h1 {
-            color: var(--accent); margin: 0; font-size: 1.65rem; letter-spacing: 1.5px;
-            font-weight: 900; text-shadow: 0 0 18px var(--accent-glow);
+            color: var(--accent); margin: 0; font-size: 1.55rem; letter-spacing: 2px;
+            font-weight: 900; text-shadow: 0 2px 18px var(--accent-glow);
         }
 
         .stats-bar {
-            display: flex; justify-content: center; gap: 14px; align-items: center;
-            margin-top: 4px; font-family: monospace; font-size: 0.95rem;
+            display: flex; justify-content: center; gap: 8px; align-items: center;
+            margin-top: 6px;
         }
-        #timer { color: var(--text-muted); font-weight: 600; }
-        .level-display { color: var(--accent); font-weight: 800; }
-        .gems-display { color: #facc15; font-weight: 800; }
+        .stat-pill {
+            background: var(--card-bg); border: 1px solid rgba(255,255,255,0.1);
+            padding: 4px 11px; border-radius: 999px; font-size: 0.82rem;
+            font-weight: 800; display: flex; align-items: center; gap: 5px;
+            backdrop-filter: blur(6px); box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+        }
+        .level-display { color: var(--accent); border-color: rgba(255,255,255,0.14); }
+        #timer { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+        .gems-display { color: #facc15; border-color: rgba(250, 204, 21, 0.25); }
 
         .diff-selector {
-            display: flex; gap: 6px; justify-content: center; margin: 8px 0;
-            width: 92vw; max-width: 440px;
+            display: flex; gap: 6px; justify-content: center; margin: 6px 0 8px;
+            width: 92vw; max-width: 430px;
+            background: rgba(0,0,0,0.25); padding: 4px; border-radius: 14px;
+            border: 1px solid rgba(255,255,255,0.08);
         }
         .btn-diff {
-            flex: 1; padding: 7px 2px; background: var(--card-bg); border: 1px solid var(--grid-line);
-            color: var(--text); border-radius: 10px; font-size: 0.7rem; font-weight: 800;
-            cursor: pointer; text-transform: uppercase; transition: all 0.2s;
+            flex: 1; padding: 7px 2px; background: transparent; border: none;
+            color: var(--text-muted); border-radius: 10px; font-size: 0.68rem; font-weight: 800;
+            cursor: pointer; text-transform: uppercase; transition: all 0.2s ease;
             display: flex; flex-direction: column; align-items: center; gap: 2px;
         }
-        .btn-diff span { font-size: 0.62rem; color: #facc15; font-weight: 700; }
+        .btn-diff span { font-size: 0.64rem; color: #facc15; font-weight: 800; }
+        .btn-diff:hover:not(.active) { color: var(--text); background: rgba(255,255,255,0.05); }
         .btn-diff.active {
-            background: var(--accent); color: var(--accent-text); border-color: var(--accent);
-            box-shadow: 0 0 14px var(--accent-glow);
+            background: var(--accent); color: var(--accent-text);
+            box-shadow: 0 3px 12px var(--accent-glow);
         }
         .btn-diff.active span { color: var(--accent-text); font-weight: 900; }
 
         .sudoku-grid {
             display: grid; grid-template-columns: repeat(9, 1fr);
-            background-color: var(--grid-line); border: 3px solid var(--grid-line);
-            border-radius: 12px; width: 92vw; max-width: 430px;
-            aspect-ratio: 1 / 1; margin: 6px 0; overflow: hidden;
-            box-shadow: 0 12px 28px rgba(0,0,0,0.45), 0 0 20px var(--accent-glow);
+            background-color: var(--card-solid); border: 3px solid var(--grid-line);
+            border-radius: 16px; width: 92vw; max-width: 430px;
+            aspect-ratio: 1 / 1; margin: 2px 0 8px; overflow: hidden;
+            box-shadow: 0 16px 36px rgba(0,0,0,0.55), 0 0 24px var(--accent-glow);
         }
 
         .cell {
-            background: var(--card-bg); border: 1px solid rgba(255,255,255,0.06);
+            background: var(--card-solid);
+            border-right: 1px solid var(--grid-subline);
+            border-bottom: 1px solid var(--grid-subline);
             display: flex; justify-content: center; align-items: center;
-            font-size: 1.35rem; font-weight: 800; cursor: pointer;
-            position: relative; color: var(--accent); transition: background 0.1s;
+            font-size: 1.4rem; font-weight: 800; cursor: pointer;
+            position: relative; color: var(--accent);
+            transition: background 0.12s ease, transform 0.08s ease;
         }
 
         .cell:nth-child(3n) { border-right: 2.5px solid var(--grid-line); }
         .cell:nth-child(9n) { border-right: none; }
         .cell:nth-child(n+19):nth-child(-n+27),
         .cell:nth-child(n+46):nth-child(-n+54) { border-bottom: 2.5px solid var(--grid-line); }
+        .cell:nth-child(n+73) { border-bottom: none; }
 
-        .cell.fixed { color: var(--cell-fixed); background: rgba(0, 0, 0, 0.22); }
-        .cell.area-highlight { background: var(--highlight-area); }
-        .cell.fixed.area-highlight { background: rgba(0, 0, 0, 0.12); }
-        .cell.same-number { background: var(--highlight-same) !important; }
+        .cell.fixed { color: var(--cell-fixed); background: rgba(0, 0, 0, 0.24); }
+        .cell.same-number {
+            background: var(--highlight-same) !important;
+            text-shadow: 0 0 10px var(--accent-glow);
+        }
 
         .cell.selected {
             background: var(--highlight-sel) !important;
@@ -187,9 +215,9 @@
         }
 
         .cell.error {
-            background: #9f1239 !important;
+            background: linear-gradient(135deg, #be123c, #881337) !important;
             color: #ffffff !important;
-            animation: shake 0.25s ease-in-out;
+            animation: shake 0.28s ease-in-out;
         }
 
         @keyframes shake {
@@ -200,68 +228,88 @@
 
         .notes-grid {
             display: grid; grid-template-columns: repeat(3, 1fr);
-            width: 100%; height: 100%; font-size: 0.55rem; color: var(--text-muted);
+            width: 100%; height: 100%; font-size: 0.56rem; color: var(--text-muted);
             padding: 2px; text-align: center; align-items: center; font-weight: 700;
         }
 
         .numpad {
             display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px;
-            width: 92vw; max-width: 430px; margin-top: 6px;
+            width: 92vw; max-width: 430px; margin-top: 2px;
         }
 
         .num-btn {
-            background: var(--card-bg); border: 1px solid var(--grid-line); color: var(--text);
-            padding: 11px 0; border-radius: 10px; font-size: 1.25rem;
-            font-weight: 800; cursor: pointer; transition: all 0.15s;
+            background: var(--card-bg); border: 1px solid rgba(255,255,255,0.12);
+            color: var(--text); padding: 11px 0; border-radius: 12px; font-size: 1.25rem;
+            font-weight: 800; cursor: pointer; backdrop-filter: blur(6px);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+            transition: all 0.14s ease;
         }
-        .num-btn:active { transform: scale(0.95); }
-        .num-btn.completed { opacity: 0.22; pointer-events: none; }
+        .num-btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+        .num-btn:active { transform: scale(0.94); }
 
         .actions {
-            display: grid; grid-template-columns: 1.2fr 1.1fr 1.1fr; gap: 8px;
+            display: grid; grid-template-columns: 1.15fr 1.15fr 1fr; gap: 8px;
             width: 92vw; max-width: 430px; margin-top: 8px;
         }
         .actions button {
-            padding: 11px 6px; border-radius: 10px; border: none; font-weight: 800;
-            cursor: pointer; text-transform: uppercase; font-size: 0.78rem;
-            transition: transform 0.15s, opacity 0.2s;
+            padding: 12px 6px; border-radius: 12px; border: none; font-weight: 800;
+            cursor: pointer; text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.5px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+            transition: transform 0.15s ease, filter 0.15s ease;
         }
+        .actions button:hover { filter: brightness(1.08); }
         .actions button:active { transform: scale(0.96); }
-        .btn-tool { background: var(--card-bg); color: var(--text); border: 1px solid var(--grid-line) !important; }
-        .btn-tool.active { background: var(--accent); color: var(--accent-text); border-color: var(--accent) !important; }
+        .btn-tool {
+            background: var(--card-bg); color: var(--text);
+            border: 1px solid rgba(255,255,255,0.14) !important;
+        }
+        .btn-tool.active {
+            background: var(--accent); color: var(--accent-text);
+            border-color: var(--accent) !important;
+            box-shadow: 0 0 14px var(--accent-glow);
+        }
 
-        /* Modali & Boutique */
         .modal-overlay {
             position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(5, 10, 20, 0.88); display: flex; flex-direction: column;
+            background: rgba(4, 8, 16, 0.85); display: flex; flex-direction: column;
             align-items: center; justify-content: center; z-index: 1000;
-            backdrop-filter: blur(7px); padding: 15px;
+            backdrop-filter: blur(10px); padding: 15px;
         }
         .modal-content {
-            background: var(--card-bg); padding: 20px; border-radius: 22px; text-align: center;
-            border: 2px solid var(--accent); box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6), 0 0 24px var(--accent-glow);
+            background: var(--card-solid); padding: 22px; border-radius: 24px; text-align: center;
+            border: 2px solid var(--accent); box-shadow: 0 22px 50px rgba(0, 0, 0, 0.7), 0 0 28px var(--accent-glow);
             max-width: 390px; width: 100%; max-height: 86vh; display: flex; flex-direction: column;
         }
         .modal-header-row {
-            display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;
+            display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;
         }
-        .modal-content h2 { color: var(--accent); margin: 0; font-size: 1.45rem; }
+        .modal-content h2 { color: var(--accent); margin: 0; font-size: 1.5rem; letter-spacing: 0.8px; }
         .shop-counter {
-            font-size: 0.75rem; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+            font-size: 0.75rem; font-weight: 800; padding: 4px 10px; border-radius: 999px;
             background: rgba(255,255,255,0.08); color: var(--text-muted);
         }
         .shop-balance {
             color: #facc15; font-weight: 900; font-size: 1rem; text-align: left;
-            background: rgba(0,0,0,0.25); padding: 8px 12px; border-radius: 10px;
+            background: rgba(0,0,0,0.3); padding: 9px 14px; border-radius: 12px;
             border: 1px solid rgba(250, 204, 21, 0.25);
+        }
+
+        .win-summary-box {
+            background: rgba(0,0,0,0.28); border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px; padding: 14px; margin: 12px 0;
+            display: flex; flex-direction: column; gap: 8px;
+        }
+        .win-row {
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 0.9rem; font-weight: 700;
         }
 
         .shop-tabs {
             display: flex; gap: 8px; margin: 10px 0;
         }
         .shop-tab {
-            flex: 1; padding: 8px; border-radius: 10px; border: 1px solid var(--grid-line);
-            background: rgba(0,0,0,0.2); color: var(--text); font-weight: 800; cursor: pointer;
+            flex: 1; padding: 9px; border-radius: 11px; border: 1px solid rgba(255,255,255,0.12);
+            background: rgba(0,0,0,0.25); color: var(--text); font-weight: 800; cursor: pointer;
             font-size: 0.82rem; transition: all 0.2s;
         }
         .shop-tab.active { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
@@ -299,24 +347,23 @@
         .badge-tag { background: rgba(255,255,255,0.1); color: var(--text-muted); }
 
         .shop-item button.action-btn {
-            padding: 8px 13px; border-radius: 9px; border: none; font-weight: 800;
+            padding: 8px 13px; border-radius: 10px; border: none; font-weight: 800;
             font-size: 0.76rem; cursor: pointer; background: var(--accent); color: var(--accent-text);
             min-width: 84px; transition: transform 0.15s, opacity 0.2s; flex-shrink: 0;
         }
         .shop-item button.action-btn:hover:not(:disabled) { transform: scale(1.04); }
-        .shop-item button.action-btn:disabled { opacity: 0.55; cursor: default; }
+        .shop-item button.action-btn:disabled { opacity: 0.5; cursor: default; }
 
         .btn-close-modal {
-            width: 100%; padding: 11px; background: #475569; color: white;
-            border: none; border-radius: 10px; font-weight: 800; font-size: 0.95rem; cursor: pointer;
+            width: 100%; padding: 12px; background: rgba(255,255,255,0.12); color: white;
+            border: 1px solid rgba(255,255,255,0.15); border-radius: 12px; font-weight: 800; font-size: 0.92rem; cursor: pointer;
         }
 
-        /* Toast Notification */
         #toast {
             position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(100px);
-            background: var(--accent); color: var(--accent-text); padding: 10px 20px;
-            border-radius: 30px; font-weight: 800; font-size: 0.85rem; z-index: 2000;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.4); transition: transform 0.3s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+            background: var(--accent); color: var(--accent-text); padding: 10px 22px;
+            border-radius: 999px; font-weight: 800; font-size: 0.85rem; z-index: 2000;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.45); transition: transform 0.3s cubic-bezier(0.18, 0.89, 0.32, 1.28);
             pointer-events: none; white-space: nowrap;
         }
         #toast.show { transform: translateX(-50%) translateY(0); }
@@ -332,17 +379,17 @@
     <div class="header">
         <h1>MASTER SUDOKU</h1>
         <div class="stats-bar">
-            <div class="level-display">LV. <span id="lvl">1</span></div>
-            <div id="timer">00:00</div>
-            <div class="gems-display">💎 <span id="pts">0</span></div>
+            <div class="stat-pill level-display">LV. <span id="lvl">1</span></div>
+            <div class="stat-pill" id="timer">00:00</div>
+            <div class="stat-pill gems-display">💎 <span id="pts">0</span></div>
         </div>
     </div>
 
     <div class="diff-selector">
-        <button class="btn-diff active" onclick="setDifficulty('easy', this)">Facile <span>+500 💎</span></button>
-        <button class="btn-diff" onclick="setDifficulty('medium', this)">Media <span>+1000 💎</span></button>
-        <button class="btn-diff" onclick="setDifficulty('hard', this)">Difficile <span>+2000 💎</span></button>
-        <button class="btn-diff" onclick="setDifficulty('master', this)">Maestro <span>+3500 💎</span></button>
+        <button class="btn-diff active" data-diff="easy" onclick="setDifficulty('easy', this)">Facile <span id="reward-easy">+400 💎</span></button>
+        <button class="btn-diff" data-diff="medium" onclick="setDifficulty('medium', this)">Media <span id="reward-medium">+1000 💎</span></button>
+        <button class="btn-diff" data-diff="hard" onclick="setDifficulty('hard', this)">Difficile <span id="reward-hard">+2000 💎</span></button>
+        <button class="btn-diff" data-diff="impossible" onclick="setDifficulty('impossible', this)">Impossibile <span id="reward-impossible">+3000 💎</span></button>
     </div>
 
     <div class="sudoku-grid" id="grid"></div>
@@ -362,19 +409,34 @@
 
     <div class="actions">
         <button id="btn-note" class="btn-tool" onclick="toggleNoteMode()">✏️ Note: Off</button>
-        <button onclick="checkWin()" style="background: var(--accent); color: var(--accent-text);">Verifica</button>
-        <button onclick="initGame()" style="background: var(--success); color: #fff;">Nuovo</button>
+        <button onclick="checkWin()" style="background: var(--accent); color: var(--accent-text);">✓ Verifica</button>
+        <button onclick="initGame()" style="background: var(--success); color: #fff;">↻ Nuovo</button>
     </div>
 
     <!-- Modal Vittoria -->
     <div id="win-modal" class="modal-overlay hidden">
         <div class="modal-content">
             <h2>🏆 VITTORIA!</h2>
-            <p id="win-diff-label" style="color: var(--text-muted); margin: 0; font-size: 0.9rem; text-transform: uppercase;"></p>
-            <p id="win-time" style="font-size: 1.1rem; font-weight: bold; margin: 10px 0;">Tempo: 00:00</p>
-            <p id="win-bonus" style="color: #facc15; font-weight: 900; font-size: 1.15rem; margin: 8px 0;">+500 💎 salvati!</p>
-            <p id="win-hub-points" style="color: var(--success); font-weight: 800; font-size: 0.95rem; margin: 4px 0 10px;">+50 pt inviati all'Hub</p>
-            <button onclick="closeWinModal()" style="padding: 12px; background: var(--accent); color: var(--accent-text); border: none; border-radius: 10px; font-weight: 900; cursor: pointer; margin-top: 8px;">GIOCA ANCORA</button>
+            <p id="win-diff-label" style="color: var(--text-muted); margin: 4px 0 0; font-size: 0.85rem; text-transform: uppercase; font-weight: 700;"></p>
+            <div class="win-summary-box">
+                <div class="win-row">
+                    <span style="color: var(--text-muted);">⏱️ Tempo</span>
+                    <span id="win-time">00:00</span>
+                </div>
+                <div class="win-row">
+                    <span style="color: var(--text-muted);">💎 Gemme vinte</span>
+                    <span id="win-bonus" style="color: #facc15; font-weight: 900;">+3000 💎</span>
+                </div>
+                <div class="win-row">
+                    <span style="color: var(--text-muted);">🎮 Classifica Gioco</span>
+                    <span id="win-game-points" style="color: var(--text);">+180 pt</span>
+                </div>
+                <div class="win-row">
+                    <span style="color: var(--text-muted);">🌍 Classifica Generale</span>
+                    <span id="win-hub-points" style="color: var(--success); font-weight: 900;">+3000 pt</span>
+                </div>
+            </div>
+            <button onclick="closeWinModal()" style="width: 100%; padding: 13px; background: var(--accent); color: var(--accent-text); border: none; border-radius: 12px; font-weight: 900; font-size: 0.95rem; cursor: pointer;">GIOCA ANCORA</button>
         </div>
     </div>
 
@@ -402,15 +464,13 @@
     <div id="toast">Messaggio</div>
 
     <script>
-        // Configurazione Difficoltà (gemme solo per Sudoku + base/incremento punti Hub per livello)
         const DIFF_CONFIG = {
-            easy:   { label: 'Facile',    remove: 36, reward: 500,  baseHub: 40,  stepHub: 10 },
-            medium: { label: 'Media',     remove: 46, reward: 1000, baseHub: 75,  stepHub: 15 },
-            hard:   { label: 'Difficile', remove: 54, reward: 2000, baseHub: 120, stepHub: 25 },
-            master: { label: 'Maestro',   remove: 60, reward: 3500, baseHub: 180, stepHub: 35 }
+            easy:       { label: 'Facile',      remove: 34, baseGame: 40,  stepGame: 10, baseGeneral: 400,  stepGeneral: 50  },
+            medium:     { label: 'Media',       remove: 45, baseGame: 75,  stepGame: 15, baseGeneral: 1000, stepGeneral: 100 },
+            hard:       { label: 'Difficile',   remove: 53, baseGame: 120, stepGame: 25, baseGeneral: 2000, stepGeneral: 200 },
+            impossible: { label: 'Impossibile', remove: 59, baseGame: 180, stepGame: 35, baseGeneral: 3000, stepGeneral: 300 }
         };
 
-        // Catalogo Skin con dettagli visivi
         const SKINS_CATALOG = [
             { id: 'default',   name: 'Indigo Dark',     tag: 'Classico',  price: 0,    colors: ['#0f172a', '#1e293b', '#475569', '#f59e0b'] },
             { id: 'emerald',   name: 'Emerald Classic', tag: 'Natura',    price: 1500, colors: ['#062318', '#0d3324', '#059669', '#10b981'] },
@@ -427,6 +487,7 @@
         let selectedIdx = 0, noteMode = false, seconds = 0, timerInterval;
         let currentDifficulty = 'easy';
         let hasWon = false;
+        let showVerificationErrors = false;
 
         let sudokuLevel = parseInt(localStorage.getItem('ms_sudoku_level'), 10);
         if (Number.isNaN(sudokuLevel) || sudokuLevel < 1) sudokuLevel = 1;
@@ -451,10 +512,31 @@
             setTimeout(() => toast.classList.remove('show'), 2500);
         }
 
+        function getGamePointsForLevel(level, diffKey) {
+            const cfg = DIFF_CONFIG[diffKey] || DIFF_CONFIG.easy;
+            return cfg.baseGame + Math.max(0, level - 1) * cfg.stepGame;
+        }
+
+        function getGeneralPointsForLevel(level, diffKey) {
+            const cfg = DIFF_CONFIG[diffKey] || DIFF_CONFIG.easy;
+            return cfg.baseGeneral + Math.max(0, level - 1) * cfg.stepGeneral;
+        }
+
+        function updateDifficultyRewardsUI() {
+            Object.keys(DIFF_CONFIG).forEach(diffKey => {
+                const span = document.getElementById(`reward-${diffKey}`);
+                if (span) {
+                    const val = getGeneralPointsForLevel(sudokuLevel, diffKey);
+                    span.innerText = `+${val} 💎`;
+                }
+            });
+        }
+
         function updateLevelUI() {
             sudokuLevel = Math.max(1, Math.floor(sudokuLevel));
             document.getElementById('lvl').innerText = sudokuLevel;
             localStorage.setItem('ms_sudoku_level', sudokuLevel);
+            updateDifficultyRewardsUI();
         }
 
         function updateGemsUI() {
@@ -465,13 +547,6 @@
             localStorage.setItem('ms_sudoku_gems', sudokuGems);
         }
 
-        // Punti separati dalle gemme: crescono in base al livello del Sudoku
-        function getHubPointsForLevel(level, diffKey) {
-            const cfg = DIFF_CONFIG[diffKey] || DIFF_CONFIG.easy;
-            return cfg.baseHub + Math.max(0, level - 1) * cfg.stepHub;
-        }
-
-        /* --- GESTIONE BOUTIQUE --- */
         function applySkin(skinId) {
             document.body.className = skinId !== 'default' ? `theme-${skinId}` : '';
             activeSkin = skinId;
@@ -556,7 +631,7 @@
                 <div class="shop-item">
                     <div>
                         <strong style="font-size: 0.9rem;">💡 Rivela Cella</strong><br>
-                        <small style="color: var(--text-muted);">Inserisce il numero esatto nella cella selezionata</small><br>
+                        <small style="color: var(--text-muted);">Inserisce un numero valido nella cella selezionata</small><br>
                         <small style="color: #facc15; font-weight: 700;">Costo: 250 💎</small>
                     </div>
                     <button class="action-btn" ${sudokuGems < 250 ? 'disabled' : ''} onclick="buyHint()">Usa</button>
@@ -564,7 +639,7 @@
                 <div class="shop-item">
                     <div>
                         <strong style="font-size: 0.9rem;">🧹 Pulisci Errori</strong><br>
-                        <small style="color: var(--text-muted);">Rimuove tutti i numeri sbagliati dalla griglia</small><br>
+                        <small style="color: var(--text-muted);">Rimuove tutti i numeri in conflitto dalla griglia</small><br>
                         <small style="color: #facc15; font-weight: 700;">Costo: 400 💎</small>
                     </div>
                     <button class="action-btn" ${sudokuGems < 400 ? 'disabled' : ''} onclick="buyClearErrors()">Usa</button>
@@ -589,32 +664,71 @@
             }
         }
 
+        function solveBoardFrom(board) {
+            const copy = board.slice();
+            const isValid = (g, p, n) => {
+                const r = Math.floor(p / 9), c = p % 9;
+                for (let i = 0; i < 9; i++) {
+                    if (g[r * 9 + i] === n || g[i * 9 + c] === n) return false;
+                }
+                const sr = Math.floor(r / 3) * 3, sc = Math.floor(c / 3) * 3;
+                for (let i = 0; i < 3; i++) {
+                    for (let j = 0; j < 3; j++) {
+                        if (g[(sr + i) * 9 + sc + j] === n) return false;
+                    }
+                }
+                return true;
+            };
+            const backtrack = () => {
+                const empty = copy.indexOf(0);
+                if (empty === -1) return true;
+                for (let n = 1; n <= 9; n++) {
+                    if (isValid(copy, empty, n)) {
+                        copy[empty] = n;
+                        if (backtrack()) return true;
+                        copy[empty] = 0;
+                    }
+                }
+                return false;
+            };
+            return backtrack() ? copy : null;
+        }
+
         function buyHint() {
             if (sudokuGems < 250) return showToast('Servono 250 💎!');
-            if (initialPuzzle[selectedIdx] !== 0 || puzzle[selectedIdx] === solution[selectedIdx]) {
-                return showToast('Seleziona una cella vuota o errata!');
+            if (initialPuzzle[selectedIdx] !== 0) {
+                return showToast('Seleziona una cella modificabile!');
+            }
+            const refSolution = solveBoardFrom(puzzle) || solveBoardFrom(initialPuzzle) || solution;
+            if (!refSolution) {
+                return showToast('Risolvi prima i conflitti presenti sulla griglia!');
+            }
+            if (puzzle[selectedIdx] === refSolution[selectedIdx]) {
+                return showToast('La cella ha già un valore valido!');
             }
             sudokuGems -= 250;
             updateGemsUI();
             closeShop();
             const wasNote = noteMode;
             noteMode = false;
-            inputNum(solution[selectedIdx]);
+            inputNum(refSolution[selectedIdx]);
             noteMode = wasNote;
-            showToast('Cella risolta!');
+            showToast('Cella compilata!');
         }
 
         function buyClearErrors() {
             if (sudokuGems < 400) return showToast('Servono 400 💎!');
+            const badSet = findConflictingIndices(puzzle, initialPuzzle);
             let removed = 0;
-            for (let i = 0; i < 81; i++) {
-                if (initialPuzzle[i] === 0 && puzzle[i] !== 0 && puzzle[i] !== solution[i]) {
+            badSet.forEach(i => {
+                if (initialPuzzle[i] === 0 && puzzle[i] !== 0) {
                     puzzle[i] = 0;
                     removed++;
                 }
-            }
-            if (removed === 0) return showToast('Nessun errore trovato sulla griglia!');
+            });
+            if (removed === 0) return showToast('Nessun conflitto trovato sulla griglia!');
             sudokuGems -= 400;
+            showVerificationErrors = false;
             updateGemsUI();
             closeShop();
             renderGrid();
@@ -622,7 +736,6 @@
             showToast(`Rimossi ${removed} errori!`);
         }
 
-        /* --- LOGICA SUDOKU AVANZATA (SOLUZIONE UNICA) --- */
         function setDifficulty(diff, btn) {
             if (!DIFF_CONFIG[diff]) return;
             currentDifficulty = diff;
@@ -631,15 +744,25 @@
             initGame();
         }
 
-        function triggerGameWin(gameKey, pointsGained) {
+        function triggerGameWin(gameKey, gamePoints, generalPoints) {
             const target = window.opener || (window.parent !== window ? window.parent : null);
-            if (target) target.postMessage({ gameKey, points: pointsGained, level: sudokuLevel }, '*');
+            if (target) {
+                target.postMessage({
+                    gameKey,
+                    points: gamePoints,
+                    gamePoints: gamePoints,
+                    generalPoints: generalPoints,
+                    difficulty: currentDifficulty,
+                    level: sudokuLevel
+                }, '*');
+            }
         }
 
         function initGame() {
             clearInterval(timerInterval);
             seconds = 0;
             hasWon = false;
+            showVerificationErrors = false;
             notes = Array(81).fill().map(() => []);
             document.getElementById('win-modal').classList.add('hidden');
             document.getElementById('timer').innerText = "00:00";
@@ -651,12 +774,12 @@
                 document.getElementById('timer').innerText = `${m}:${s}`;
             }, 1000);
 
-            generateUniqueSudoku();
+            generateSudoku();
             renderGrid();
             selectCell(0);
         }
 
-        function generateUniqueSudoku() {
+        function generateSudoku() {
             let grid = Array(81).fill(0);
 
             const isValid = (g, p, n) => {
@@ -690,47 +813,96 @@
                 return true;
             };
 
-            const countSolutions = (g, limit = 2) => {
-                let emptyIdx = g.indexOf(0);
-                if (emptyIdx === -1) return 1;
-                let count = 0;
-                for (let n = 1; n <= 9; n++) {
-                    if (isValid(g, emptyIdx, n)) {
-                        g[emptyIdx] = n;
-                        count += countSolutions(g, limit - count);
-                        g[emptyIdx] = 0;
-                        if (count >= limit) return count;
-                    }
-                }
-                return count;
-            };
-
             fillGrid(grid);
             solution = grid.slice();
 
             let workPuzzle = grid.slice();
-            let targetRemove = DIFF_CONFIG[currentDifficulty].remove;
+            const targetRemove = DIFF_CONFIG[currentDifficulty].remove;
             let positions = [...Array(81).keys()].sort(() => Math.random() - 0.5);
-            let removed = 0;
 
-            for (let pos of positions) {
-                if (removed >= targetRemove) break;
-                let backup = workPuzzle[pos];
-                workPuzzle[pos] = 0;
-                if (countSolutions(workPuzzle.slice(), 2) === 1) {
-                    removed++;
-                } else {
-                    workPuzzle[pos] = backup;
-                }
+            for (let i = 0; i < targetRemove && i < positions.length; i++) {
+                workPuzzle[positions[i]] = 0;
             }
 
             initialPuzzle = workPuzzle.slice();
             puzzle = workPuzzle.slice();
         }
 
+        // Controlla cifre fisse, righe, colonne e blocchi 3x3
+        function findConflictingIndices(board, fixedBoard) {
+            const conflicts = new Set();
+
+            for (let i = 0; i < 81; i++) {
+                if (fixedBoard[i] !== 0 && board[i] !== 0 && board[i] !== fixedBoard[i]) {
+                    conflicts.add(i);
+                }
+            }
+
+            for (let k = 0; k < 9; k++) {
+                const rowSeen = new Map();
+                const colSeen = new Map();
+                for (let m = 0; m < 9; m++) {
+                    const rIdx = k * 9 + m;
+                    const rVal = board[rIdx];
+                    if (rVal >= 1 && rVal <= 9) {
+                        if (rowSeen.has(rVal)) {
+                            conflicts.add(rowSeen.get(rVal));
+                            conflicts.add(rIdx);
+                        } else {
+                            rowSeen.set(rVal, rIdx);
+                        }
+                    }
+
+                    const cIdx = m * 9 + k;
+                    const cVal = board[cIdx];
+                    if (cVal >= 1 && cVal <= 9) {
+                        if (colSeen.has(cVal)) {
+                            conflicts.add(colSeen.get(cVal));
+                            conflicts.add(cIdx);
+                        } else {
+                            colSeen.set(cVal, cIdx);
+                        }
+                    }
+                }
+            }
+
+            for (let br = 0; br < 3; br++) {
+                for (let bc = 0; bc < 3; bc++) {
+                    const boxSeen = new Map();
+                    for (let dr = 0; dr < 3; dr++) {
+                        for (let dc = 0; dc < 3; dc++) {
+                            const idx = (br * 3 + dr) * 9 + (bc * 3 + dc);
+                            const val = board[idx];
+                            if (val >= 1 && val <= 9) {
+                                if (boxSeen.has(val)) {
+                                    conflicts.add(boxSeen.get(val));
+                                    conflicts.add(idx);
+                                } else {
+                                    boxSeen.set(val, idx);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            return conflicts;
+        }
+
+        function isValidCompletedSudoku(board, fixedBoard) {
+            for (let i = 0; i < 81; i++) {
+                if (board[i] < 1 || board[i] > 9) return false;
+                if (fixedBoard[i] !== 0 && board[i] !== fixedBoard[i]) return false;
+            }
+            return findConflictingIndices(board, fixedBoard).size === 0;
+        }
+
         function renderGrid() {
             const gridEl = document.getElementById('grid');
             gridEl.innerHTML = '';
+            const conflicts = showVerificationErrors
+                ? findConflictingIndices(puzzle, initialPuzzle)
+                : new Set();
 
             for (let i = 0; i < 81; i++) {
                 const cell = document.createElement('div');
@@ -742,7 +914,7 @@
                     cell.innerText = initialPuzzle[i];
                 } else if (puzzle[i] !== 0) {
                     cell.innerText = puzzle[i];
-                    if (puzzle[i] !== solution[i]) {
+                    if (showVerificationErrors && conflicts.has(i)) {
                         cell.classList.add('error');
                     }
                 } else if (notes[i].length > 0) {
@@ -759,25 +931,15 @@
                 cell.onclick = () => selectCell(i);
                 gridEl.appendChild(cell);
             }
-
-            updateCompletedNumbers();
         }
 
         function selectCell(idx) {
             selectedIdx = idx;
             const cells = document.querySelectorAll('.cell');
-            const selR = Math.floor(idx / 9);
-            const selC = idx % 9;
-            const selBoxR = Math.floor(selR / 3);
-            const selBoxC = Math.floor(selC / 3);
             const selVal = puzzle[idx];
 
             cells.forEach((cell, i) => {
-                cell.classList.remove('selected', 'area-highlight', 'same-number');
-                const r = Math.floor(i / 9);
-                const c = i % 9;
-                const sameArea = (r === selR || c === selC || (Math.floor(r / 3) === selBoxR && Math.floor(c / 3) === selBoxC));
-                if (sameArea) cell.classList.add('area-highlight');
+                cell.classList.remove('selected', 'same-number');
                 if (selVal !== 0 && puzzle[i] === selVal) cell.classList.add('same-number');
                 if (i === idx) cell.classList.add('selected');
             });
@@ -792,6 +954,8 @@
 
         function inputNum(num) {
             if (hasWon || selectedIdx === null || initialPuzzle[selectedIdx] !== 0) return;
+
+            showVerificationErrors = false;
 
             if (num === 0) {
                 puzzle[selectedIdx] = 0;
@@ -815,56 +979,48 @@
             notes[selectedIdx] = [];
             renderGrid();
             selectCell(selectedIdx);
-
-            if (!puzzle.includes(0)) {
-                checkWin();
-            }
-        }
-
-        function updateCompletedNumbers() {
-            for (let n = 1; n <= 9; n++) {
-                let count = 0;
-                for (let i = 0; i < 81; i++) {
-                    if (puzzle[i] === n && puzzle[i] === solution[i]) count++;
-                }
-                const btn = document.querySelector(`.numpad .num-btn:nth-child(${n})`);
-                if (btn) btn.classList.toggle('completed', count >= 9);
-            }
         }
 
         function checkWin() {
             if (hasWon) return;
 
-            const isComplete = puzzle.every((val, idx) => val === solution[idx]);
-            if (!isComplete) {
-                let hasErrors = false;
-                for (let i = 0; i < 81; i++) {
-                    if (puzzle[i] !== 0 && puzzle[i] !== solution[i]) hasErrors = true;
+            const hasEmpty = puzzle.includes(0);
+            const hasErrors = findConflictingIndices(puzzle, initialPuzzle).size > 0;
+            const isSolved = !hasEmpty && isValidCompletedSudoku(puzzle, initialPuzzle);
+
+            if (!isSolved) {
+                showVerificationErrors = true;
+                renderGrid();
+                selectCell(selectedIdx);
+                if (hasErrors) {
+                    showToast('❌ Ci sono numeri in conflitto su riga, colonna o 3×3!');
+                } else {
+                    showToast('✅ Finora nessun conflitto! Completa le celle vuote.');
                 }
-                showToast(hasErrors ? 'Ci sono ancora numeri errati!' : 'Completa tutte le celle prima di verificare!');
                 return;
             }
 
             hasWon = true;
+            showVerificationErrors = false;
             clearInterval(timerInterval);
 
             const cfg = DIFF_CONFIG[currentDifficulty];
-            const earnedGems = cfg.reward;
-            const hubPoints = getHubPointsForLevel(sudokuLevel, currentDifficulty);
+            const gamePoints = getGamePointsForLevel(sudokuLevel, currentDifficulty);
+            const generalPoints = getGeneralPointsForLevel(sudokuLevel, currentDifficulty);
+            const earnedGems = generalPoints;
 
-            // 1. Gemme solo per il Sudoku
             sudokuGems += earnedGems;
             updateGemsUI();
 
-            // 2. Invio punti all'Hub in base al livello attuale, poi avanzamento livello
-            triggerGameWin('sudoku', hubPoints);
+            triggerGameWin('sudoku', gamePoints, generalPoints);
             sudokuLevel += 1;
             updateLevelUI();
 
-            document.getElementById('win-diff-label').innerText = `${cfg.label} — Livello ${sudokuLevel - 1} completato`;
-            document.getElementById('win-time').innerText = `Tempo: ${document.getElementById('timer').innerText}`;
-            document.getElementById('win-bonus').innerText = `+${earnedGems} 💎 (Boutique Sudoku)`;
-            document.getElementById('win-hub-points').innerText = `+${hubPoints} pt inviati all'Hub`;
+            document.getElementById('win-diff-label').innerText = `${cfg.label} • Livello ${sudokuLevel - 1} completato`;
+            document.getElementById('win-time').innerText = document.getElementById('timer').innerText;
+            document.getElementById('win-bonus').innerText = `+${earnedGems} 💎`;
+            document.getElementById('win-game-points').innerText = `+${gamePoints} pt`;
+            document.getElementById('win-hub-points').innerText = `+${generalPoints} pt`;
             document.getElementById('win-modal').classList.remove('hidden');
         }
 
